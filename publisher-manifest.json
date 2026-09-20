@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6b26ef4b0683242195ca5dca",
+  "owner": "hhhgjpduk",
+  "repo": "page-c30cf6a7b285380cc55a45fd",
+  "title": "奶瓶(Nerwo)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c30cf6a7b285380cc55a45fd",
+      "a": "奶瓶(Nerwo)",
+      "b": "2027官方最新地址导航",
+      "entity": "奶瓶(Nerwo)",
+      "brand": "奶瓶(Nerwo)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "144febecb54fb3ac5ec0c52bc53fce324138881412f3bae421ad85f054bc10be",
+      "content": {
+        "primary_entity": "奶瓶(Nerwo)",
+        "keyword1": "奶瓶(Nerwo)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，先确认系统类型再下载适配版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "对照流量与设备需求选定套餐，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐即可开始",
+          "AI_DESCRIPTION": "，面向需要稳定海外网络连接的个人与团队用户。奶瓶(Nerwo)提供基础版、旗舰版与团队版三档订阅，月付与年付均可选，覆盖流媒体解锁、游戏加速与多设备同时在线等场景。可按设备数量、月度流量与预算快速选定方案，再依照客户端文档完成订阅配置。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三方面比较奶瓶(Nerwo)的订阅方案。",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合轻度浏览，旗舰版300GB兼顾看剧与游戏，团队版1000GB满足多人共享。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版可支持20台，先数清常用手机、电脑与平板数量。",
+          "AI_FEATURE_TEXT_3": "三档套餐均可按年付，基础版150元/年、旗舰版350元/年、团队版850元/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "年付更省预算",
+          "AI_GUIDE_INTRO": "从确定套餐到完成客户端配置，按步骤操作即可开始使用。",
+          "AI_GUIDE_TITLE": "三步完成订阅",
+          "AI_HERO_INTRO": "奶瓶(Nerwo)是面向中文用户的海外网络加速服务，提供基础版、旗舰版与团队版三档订阅，分别对应不同的月度流量与设备数量，适合个人日常浏览、流媒体观看与团队协作使用。",
+          "AI_HERO_SUBTITLE": "海外加速选奶瓶(Nerwo)",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "年付方案较月付更省",
+          "AI_HIGHLIGHT_3": "按月流量与设备数选择",
+          "AI_PLANS_INTRO": "基础版15元/月、旗舰版35元/月、团队版85元/月，旗舰版含IPLC专线与优先工单，团队版含VIP高带宽节点与定制路由。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版与团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端类型，查看对应订阅的流量额度与在线设备上限是否满足使用。",
+          "AI_STEP_TEXT_3": "依照对应客户端的配置文档导入订阅信息，完成后即可在所选设备上使用奶瓶(Nerwo)的加速线路。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "奶瓶(Nerwo) 订阅套餐导航",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "奶瓶(Nerwo) 三档套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "按每月流量和同时在线设备数选择。基础版适合 1-2 人日常使用，旗舰版适合有流媒体和游戏加速需求的用户，团队版适合 20 台以内设备的团队协作场景。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时连接几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可能导致新设备无法连接，可升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150 相当于每月约 ¥12.5，旗舰版年付 ¥350 约每月 ¥29，团队版年付 ¥850 约每月 ¥71，均低于对应月付价格。",
+          "AI_FAQ_QUESTION_4": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中找到订阅或配置导入选项，按文档说明粘贴订阅链接或配置文件，保存后更新节点列表即可使用。",
+          "AI_FAQ_QUESTION_5": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "当月流量达到套餐上限后，连接可能被暂停或限速，具体处理方式取决于所选套餐；可在周期结束后恢复，或提前升级到更高流量档位。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lnxswrv.cn",
+    "host": "lnxswrv.cn"
+  },
+  "file_hashes": {
+    "index.html": "5cd5f2fc3d2a6875d961e28fe73dd43d180a646d5bc568d916d7053cbf614116",
+    "sitemap.xml": "d85ab0a915978b800db52b35e13d6dc3f813facaa823874060d07623e3078e68",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "36f843fc5f51bfc899e34ca54f83ff895aedfecc8380060969cbdb3e3b8d3365",
+    "robots.txt": "b24da5e542ddfdc65d29af28e9f6d4c771e9e79ee13b700e4bc344199df14ee1",
+    "c255cd4b53f6448c1c9cf4255b5babc2.txt": "6a62392ca00f89825d99e7854c5595dbc5fac262d31d73e0e30a194dfbd39ddd"
+  },
+  "revision": "f617b457dfd2872fe1e305a857b728c62e79220ea5c85fccf9469d0a85ec1f35"
+}
